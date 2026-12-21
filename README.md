@@ -80,8 +80,6 @@ The project uses a dataset containing 500 student observations and six variables
 
 Dataset Source: Student Performance Dataset by Rabie El Kharoua (Kaggle).
 
-[Add the original Kaggle dataset URL here.]
-
 ## Installation
 
 Install R and RStudio, then install the required packages:
